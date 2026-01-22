@@ -1,11 +1,14 @@
 package testCaseRepo;
 
+import org.testng.annotations.Test;
+
 import GenericUtility.BaseClass;
 import POMclass.CreatingNewLeadsPage;
 import POMclass.HomePage;
 import POMclass.LeadsPage;
 
 public class TC_003 extends BaseClass {
+	@Test
 	public void LE_003() throws Exception {
 		HomePage hp=new HomePage(driver);
 		hp.clickonleadsMenu();

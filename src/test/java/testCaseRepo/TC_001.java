@@ -25,8 +25,4 @@ public class TC_001 extends BaseClass{
 		CreatingNewLeadsPage cnlp=new CreatingNewLeadsPage(driver);
 		cnlp.createNewLead(fname, sname, company);
 	}
-	@Test
-	public void hi() {
-		System.out.println("Hello");
-	}
 }
